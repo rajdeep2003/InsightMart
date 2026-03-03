@@ -53,10 +53,17 @@ Environment Variables (Create a .env file)
 docker run --name redis-container -d -p 6379:6379 redis
 ```
 ### Setup Node.js Backend
+Create a `.env` file in the `backend/node` directory with your Supabase credentials:
+```env
+SUPABASE_URL=your_supabase_url
+SUPABASE_KEY=your_supabase_key
+```
+
+Run the backend:
 ```sh
 cd backend/node
 npm install
-npm run dev
+npm run dev # Runs on port 5000
 ```
 ### Setup Flask Backend (ML Models)
 ```sh

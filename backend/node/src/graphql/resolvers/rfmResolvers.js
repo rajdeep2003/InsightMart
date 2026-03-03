@@ -121,7 +121,7 @@ const rfmMetricsResolvers = {
 
         // Make a request to the Flask API endpoint
         const response = await fetch(
-          "http://localhost:5000/rfm/generate-rfm-metrics",
+          "http://localhost:5001/rfm/generate-rfm-metrics",
           {
             method: "POST",
             headers: {
