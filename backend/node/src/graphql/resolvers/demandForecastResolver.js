@@ -1,6 +1,6 @@
 const axios = require("axios");
 
-const FLASK_API_URL = "http://127.0.0.1:5000"; // Flask backend URL
+const FLASK_API_URL = "http://127.0.0.1:5001"; // Flask backend URL
 
 // Helper function to format date keys by removing the time portion
 const formatDateKeys = (forecastData) => {

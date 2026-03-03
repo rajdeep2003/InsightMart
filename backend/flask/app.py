@@ -16,4 +16,4 @@ app.register_blueprint(rfm_bp)
 app.register_blueprint(marketBasket_bp)
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(debug=True, port=5001)
